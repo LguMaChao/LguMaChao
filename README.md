@@ -1,6 +1,12 @@
 # LguMaChao
 
-I work on operating systems, networking, and gameplay programming. I like tracing what happens between an event and its visible effect, from a process waking up to a video player running out of buffered data.
+I study how machine learning models behave under different evaluation criteria and how systems move data between processes. My current interests include educational AI and tools that explain course recommendations.
+
+## Machine learning
+
+**[Explainable course ranking](https://github.com/LguMaChao/explainable-course-ranking)** — I wrote the code for a six-person team working with 304 survey responses. Personalization put five more recorded choices in the top five, but eight fewer in first place. The project explores how the goal changes when a student wants a shortlist.
+
+**[Hull Tactical market forecasting](https://github.com/LguMaChao/market-exposure-forecasting)** — I led a two-person team comparing linear regression and LightGBM on 9,021 daily observations. I revisited the validation design to keep feature selection and scaling inside each training fold. The [synthetic notebook](https://github.com/LguMaChao/market-exposure-forecasting/blob/main/experiment.ipynb) shows why lower prediction error can coexist with a lower risk-adjusted score.
 
 ## Distributed systems
 
@@ -30,7 +36,6 @@ One mechanic changes how enemies behave in a crowd. When two enemies collide, th
 - [DNS resolver](https://github.com/LguMaChao/python-dns-resolver) — Follow a query from wire-format decoding through iterative resolution, forwarding, and TTL-based caching.
 - [Packet path analysis](https://github.com/LguMaChao/packet-path-analysis) — Trace traffic across routers and VLANs, then replay DNS and HTTP exchanges locally.
 
-## Testing and ranking
+## Software testing
 
 - [MiniRedis testing](https://github.com/LguMaChao/miniredis-testing) — I combined stateful command generation with 120 metamorphic relations to check how related command sequences change database state.
-- [Explainable course ranking](https://github.com/LguMaChao/explainable-course-ranking) — I implemented the ranking and evaluation code for a team project exploring how sparse feedback affects recommendations.
