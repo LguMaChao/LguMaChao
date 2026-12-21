@@ -15,6 +15,12 @@ I study how machine learning models behave under different evaluation criteria a
 - [TCP and binary RPC](https://github.com/LguMaChao/tcp-binary-rpc) — Follow a nested Python value through a binary codec into a C server. The tests cover 30 connected clients and a million-byte echo.
 - [Peer discovery and Chord routing](https://github.com/LguMaChao/overlay-routing) — Compare a hop-limited flood with a finger-table lookup, then see which keys change hands as peers join and leave.
 
+## Software development and testing
+
+**[Library circulation](https://github.com/LguMaChao/library-circulation)** · What happens when two readers request the last copy? I built a bilingual web app and Python client backed by Flask and SQLite. The [concurrency test](https://github.com/LguMaChao/library-circulation/blob/main/test_library.py) starts both requests together and checks that exactly one loan is recorded.
+
+- [MiniRedis testing](https://github.com/LguMaChao/miniredis-testing) — I combined stateful command generation with 120 metamorphic relations to check how related command sequences change database state.
+
 ## Gameplay programming
 
 **Spirit in Campus** · C++ · SDL · Team project, private source
@@ -35,7 +41,3 @@ One mechanic changes how enemies behave in a crowd. When two enemies collide, th
 
 - [DNS resolver](https://github.com/LguMaChao/python-dns-resolver) — Follow a query from wire-format decoding through iterative resolution, forwarding, and TTL-based caching.
 - [Packet path analysis](https://github.com/LguMaChao/packet-path-analysis) — Trace traffic across routers and VLANs, then replay DNS and HTTP exchanges locally.
-
-## Software testing
-
-- [MiniRedis testing](https://github.com/LguMaChao/miniredis-testing) — I combined stateful command generation with 120 metamorphic relations to check how related command sequences change database state.
