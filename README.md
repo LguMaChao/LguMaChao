@@ -2,6 +2,13 @@
 
 I work on operating systems, networking, and gameplay programming. I like tracing what happens between an event and its visible effect, from a process waking up to a video player running out of buffered data.
 
+## Distributed systems
+
+**[Collective communication on EC2](https://github.com/LguMaChao/collective-benchmarks)** · At what message size does a ring beat a tree? With eight workers, the first ring win in my AllReduce measurements came at 4 MiB. At 64 MiB, median time fell from 1,316 ms to 399 ms. The repository includes the 88 measurements, a plotting script and a separate study of EC2 network paths.
+
+- [TCP and binary RPC](https://github.com/LguMaChao/tcp-binary-rpc) — Follow a nested Python value through a binary codec into a C server. The tests cover 30 connected clients and a million-byte echo.
+- [Peer discovery and Chord routing](https://github.com/LguMaChao/overlay-routing) — Compare a hop-limited flood with a finger-table lookup, then see which keys change hands as peers join and leave.
+
 ## Gameplay programming
 
 **Spirit in Campus** · C++ · SDL · Team project, private source
