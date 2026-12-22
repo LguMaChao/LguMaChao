@@ -4,6 +4,8 @@ I study how machine learning models behave under different evaluation criteria a
 
 ## Machine learning
 
+**[Network containment and LLM evaluation](https://github.com/LguMaChao/network-containment-evaluation)** — I designed and ran 35 trials to test how reliably a model could schedule protective actions on weighted trees. Grouping nodes by depth raised validity from 7/15 to 12/15. The [runnable example](https://github.com/LguMaChao/network-containment-evaluation/blob/main/demo.py) shows why a legal move can still waste a turn.
+
 **[Explainable course ranking](https://github.com/LguMaChao/explainable-course-ranking)** — I wrote the code for a six-person team working with 304 survey responses. Personalization put five more recorded choices in the top five, but eight fewer in first place. The project explores how the goal changes when a student wants a shortlist.
 
 **[Hull Tactical market forecasting](https://github.com/LguMaChao/market-exposure-forecasting)** — I led a two-person team comparing linear regression and LightGBM on 9,021 daily observations. I revisited the validation design to keep feature selection and scaling inside each training fold. The [synthetic notebook](https://github.com/LguMaChao/market-exposure-forecasting/blob/main/experiment.ipynb) shows why lower prediction error can coexist with a lower risk-adjusted score.
